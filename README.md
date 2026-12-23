@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👨‍💻 Project Contributor
 
-<!--
-**AbhidevRD/AbhidevRD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Abhidev R D
 
-Here are some ideas to get you started:
+- **Role:** Project Contributor / Developer
+- **Education:** Bachelor of Computer Applications (BCA)
+- **Interests:** Python, Data Analytics, Web Development
+- **GitHub:**https://github.com/AbhidevRD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Contributions
+- Identifying and resolving project issues.
+- Fixing bugs and improving functionality.
+- Contributing code through GitHub Pull Requests.
+- Collaborating with the project owner and other developers.
+
